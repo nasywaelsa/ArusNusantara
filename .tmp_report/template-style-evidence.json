@@ -1,0 +1,168 @@
+{
+  "input": "E:\\TUGAS\\SEMESTER 5\\GEN AI\\FINAL PROJECT\\Template Laporan Workshop Kecerdasan Buatan Generatif untuk Game.docx",
+  "fonts_by_char_count": {},
+  "direct_run_formatting_runs": 236,
+  "direct_paragraph_formatting_paragraphs": 10,
+  "heading_like_paragraphs_not_heading_style": [
+    {
+      "para_index": 1,
+      "text": "LAPORAN FINAL PROJECT",
+      "style": "Normal"
+    },
+    {
+      "para_index": 2,
+      "text": "GENERATIVE AI-ASSISTED GAME DEVELOPMENT",
+      "style": "Normal"
+    },
+    {
+      "para_index": 5,
+      "text": "NAMA GAME",
+      "style": "Normal"
+    },
+    {
+      "para_index": 13,
+      "text": "1.1 Deskripsi Game",
+      "style": "Normal"
+    },
+    {
+      "para_index": 15,
+      "text": "1.2 Target Player",
+      "style": "Normal"
+    },
+    {
+      "para_index": 17,
+      "text": "1.3 Core Gameplay",
+      "style": "Normal"
+    },
+    {
+      "para_index": 19,
+      "text": "1.4 Core Loop",
+      "style": "Normal"
+    },
+    {
+      "para_index": 22,
+      "text": "1.5 Character & Environment",
+      "style": "Normal"
+    },
+    {
+      "para_index": 26,
+      "text": "2.1 AI yang Digunakan",
+      "style": "Normal"
+    },
+    {
+      "para_index": 28,
+      "text": "2.2 Contoh Prompt dan Output",
+      "style": "Normal"
+    },
+    {
+      "para_index": 31,
+      "text": "2.3 Human-in-the-Loop",
+      "style": "Normal"
+    },
+    {
+      "para_index": 34,
+      "text": "3.1 Arsitektur",
+      "style": "Normal"
+    },
+    {
+      "para_index": 37,
+      "text": "3.2 AI Agent",
+      "style": "Normal"
+    },
+    {
+      "para_index": 39,
+      "text": "3.3 MCP",
+      "style": "Normal"
+    },
+    {
+      "para_index": 41,
+      "text": "3.4 Hubungan dengan Game Engine",
+      "style": "Normal"
+    },
+    {
+      "para_index": 44,
+      "text": "4.1 Implementasi Gameplay",
+      "style": "Normal"
+    },
+    {
+      "para_index": 47,
+      "text": "4.2 Implementasi Asset",
+      "style": "Normal"
+    },
+    {
+      "para_index": 49,
+      "text": "4.3 Implementasi Game Engine",
+      "style": "Normal"
+    },
+    {
+      "para_index": 52,
+      "text": "5.1 Functional Testing",
+      "style": "Normal"
+    },
+    {
+      "para_index": 54,
+      "text": "5.2 Evaluasi Generative AI",
+      "style": "Normal"
+    }
+  ],
+  "examples": {
+    "direct_run_formatting": [
+      {
+        "para_index": 1,
+        "run_text": "LAPORAN FINAL PROJECT",
+        "style": "Normal"
+      },
+      {
+        "para_index": 2,
+        "run_text": "GENERATIVE AI-ASSISTED GAME DEVELOPMENT",
+        "style": "Normal"
+      },
+      {
+        "para_index": 5,
+        "run_text": "NAMA GAME",
+        "style": "Normal"
+      },
+      {
+        "para_index": 13,
+        "run_text": "1.1 Deskripsi Game",
+        "style": "Normal"
+      },
+      {
+        "para_index": 15,
+        "run_text": "1.2 Target Player",
+        "style": "Normal"
+      }
+    ],
+    "direct_paragraph_formatting": [
+      {
+        "para_index": 83,
+        "text": "",
+        "style": "List Bullet"
+      },
+      {
+        "para_index": 105,
+        "text": "[ TEMPAT GAMBAR / SCREENSHOT ]",
+        "style": "Normal"
+      },
+      {
+        "para_index": 116,
+        "text": "[ TEMPAT GAMBAR / SCREENSHOT ]",
+        "style": "Normal"
+      },
+      {
+        "para_index": 152,
+        "text": "[ TEMPAT GAMBAR / SCREENSHOT ]",
+        "style": "Normal"
+      },
+      {
+        "para_index": 155,
+        "text": "[ TEMPAT GAMBAR / SCREENSHOT ]",
+        "style": "Normal"
+      }
+    ]
+  },
+  "notes": [
+    "Direct formatting is not always wrong, but it often causes inconsistent output when templates change.",
+    "Heading-like paragraphs not using Heading styles can break TOC and accessibility."
+  ]
+}

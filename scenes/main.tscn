@@ -1,0 +1,218 @@
+[gd_scene load_steps=6 format=3 uid="uid://jd3004lo6wbg"]
+
+[ext_resource type="Script" uid="uid://dg88g7de4wlb6" path="res://scripts/main.gd" id="1_main"]
+[ext_resource type="PackedScene" path="res://scenes/player.tscn" id="2_player"]
+[ext_resource type="Script" uid="uid://csl8uninyid3c" path="res://scripts/score_manager.gd" id="4_score"]
+[ext_resource type="Script" uid="uid://cdhkht3b3w6te" path="res://scripts/mission_manager.gd" id="5_mission"]
+[ext_resource type="Script" path="res://scripts/main_menu.gd" id="6_menu"]
+[ext_resource type="Script" path="res://scripts/game_screens.gd" id="7_screens"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxPlay"]
+bg_color = Color(0.12, 0.73, 0.65, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxSecondary"]
+bg_color = Color(0.04, 0.2, 0.3, 0.82)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.41, 0.85, 0.87, 0.75)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[node name="Main" type="Node2D" unique_id=852902357]
+script = ExtResource("1_main")
+
+[node name="ScoreManager" type="Node" parent="." unique_id=1299519705]
+script = ExtResource("4_score")
+
+[node name="MissionManager" type="Node" parent="." unique_id=315742222]
+script = ExtResource("5_mission")
+
+[node name="FishContainer" type="Node2D" parent="." unique_id=2072734265]
+
+[node name="Player" parent="." unique_id=1907783433 instance=ExtResource("2_player")]
+position = Vector2(640, 360)
+
+[node name="Instructions" type="Label" parent="." unique_id=1016266128]
+offset_left = 24.0
+offset_top = 22.0
+theme_override_colors/font_color = Color(0.91, 0.97, 1, 1)
+theme_override_font_sizes/font_size = 20
+text = "WASD: Bergerak    Mouse: Bidik    Klik Kiri: Tembak    R: Ambil Tombak"
+
+[node name="GameplayUI" type="CanvasLayer" parent="." unique_id=1662711417]
+
+[node name="Score" type="Label" parent="GameplayUI" unique_id=682765262]
+offset_left = 1050.0
+offset_top = 22.0
+offset_right = 1255.0
+offset_bottom = 54.0
+theme_override_colors/font_color = Color(1, 0.89, 0.42, 1)
+theme_override_font_sizes/font_size = 24
+text = "SKOR: 0"
+horizontal_alignment = 2
+
+[node name="ScoreFeedback" type="Label" parent="GameplayUI" unique_id=1805569275]
+visible = false
+offset_left = 1142.0
+offset_top = 56.0
+offset_right = 1255.0
+offset_bottom = 86.0
+theme_override_colors/font_color = Color(0.53, 1, 0.7, 1)
+theme_override_font_sizes/font_size = 22
+text = "+0"
+horizontal_alignment = 2
+
+[node name="Mission" type="Label" parent="GameplayUI" unique_id=782470023]
+offset_left = 24.0
+offset_top = 58.0
+offset_right = 700.0
+offset_bottom = 91.0
+theme_override_colors/font_color = Color(0.84, 0.94, 1, 1)
+theme_override_font_sizes/font_size = 22
+text = "MISI 1"
+
+[node name="Objective" type="Label" parent="GameplayUI" unique_id=2016375817]
+offset_left = 24.0
+offset_top = 90.0
+offset_right = 720.0
+offset_bottom = 121.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 20
+text = "Target"
+
+[node name="MissionResult" type="Label" parent="GameplayUI" unique_id=714785246]
+visible = false
+offset_left = 260.0
+offset_top = 255.0
+offset_right = 1020.0
+offset_bottom = 390.0
+theme_override_colors/font_color = Color(1, 0.9, 0.38, 1)
+theme_override_font_sizes/font_size = 30
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="Timer" type="Label" parent="GameplayUI"]
+offset_left = 1050.0
+offset_top = 92.0
+offset_right = 1255.0
+offset_bottom = 124.0
+theme_override_colors/font_color = Color(0.85, 0.94, 1, 1)
+theme_override_font_sizes/font_size = 22
+text = "WAKTU: 0:00"
+horizontal_alignment = 2
+
+[node name="MainMenu" type="Control" parent="."]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 0
+script = ExtResource("6_menu")
+
+[node name="Brand" type="Label" parent="MainMenu"]
+offset_left = 89.0
+offset_top = 53.0
+offset_right = 300.0
+offset_bottom = 81.0
+theme_override_colors/font_color = Color(0.63, 0.95, 0.92, 1)
+theme_override_font_sizes/font_size = 16
+text = "ARCADE  /  LAUT NUSANTARA"
+
+[node name="Title" type="Label" parent="MainMenu"]
+offset_left = 72.0
+offset_top = 146.0
+offset_right = 610.0
+offset_bottom = 284.0
+theme_override_colors/font_color = Color(0.98, 0.94, 0.72, 1)
+theme_override_font_sizes/font_size = 52
+text = "TOMBAK\nNUSANTARA"
+
+[node name="Subtitle" type="Label" parent="MainMenu"]
+offset_left = 72.0
+offset_top = 302.0
+offset_right = 500.0
+offset_bottom = 332.0
+theme_override_colors/font_color = Color(0.89, 0.97, 1, 1)
+theme_override_font_sizes/font_size = 20
+text = "Bidik ikannya. Taklukkan lautan!"
+
+[node name="PlayButton" type="Button" parent="MainMenu"]
+offset_left = 72.0
+offset_top = 353.0
+offset_right = 388.0
+offset_bottom = 413.0
+theme_override_colors/font_color = Color(0.01, 0.14, 0.17, 1)
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxPlay")
+text = "PLAY"
+
+[node name="SettingsButton" type="Button" parent="MainMenu"]
+offset_left = 72.0
+offset_top = 430.0
+offset_right = 388.0
+offset_bottom = 490.0
+theme_override_colors/font_color = Color(0.9, 0.97, 1, 1)
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxSecondary")
+text = "Settings"
+
+[node name="QuitButton" type="Button" parent="MainMenu"]
+offset_left = 72.0
+offset_top = 507.0
+offset_right = 388.0
+offset_bottom = 567.0
+theme_override_colors/font_color = Color(0.9, 0.97, 1, 1)
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxSecondary")
+text = "Quit"
+
+[node name="AdventureBadge" type="Label" parent="MainMenu"]
+offset_left = 980.0
+offset_top = 70.0
+offset_right = 1165.0
+offset_bottom = 166.0
+theme_override_colors/font_color = Color(1, 0.91, 0.48, 1)
+theme_override_font_sizes/font_size = 23
+text = "3 LAUTAN\n1 PETUALANGAN"
+horizontal_alignment = 1
+
+[node name="Footer" type="Label" parent="MainMenu"]
+offset_left = 72.0
+offset_top = 674.0
+offset_right = 1208.0
+offset_bottom = 698.0
+theme_override_colors/font_color = Color(0.72, 0.89, 0.94, 1)
+theme_override_font_sizes/font_size = 16
+text = "Jelajahi kekayaan laut Indonesia                                      v1.0  •  PC EDITION"
+
+[node name="SettingsHint" type="Label" parent="MainMenu"]
+visible = false
+offset_left = 72.0
+offset_top = 582.0
+offset_right = 500.0
+offset_bottom = 612.0
+theme_override_colors/font_color = Color(1, 0.86, 0.45, 1)
+theme_override_font_sizes/font_size = 16
+text = "Settings akan tersedia pada pembaruan berikutnya."
+
+[node name="GameScreens" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("7_screens")
+gameplay_only = true
